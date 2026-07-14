@@ -1,4 +1,4 @@
-# Task 4 - Basic Chatbot
+# Task 2 - Basic Chatbot
 
 ## Author
 KN Aditya
